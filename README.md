@@ -71,7 +71,7 @@ npm install bd-bank-routing
 | [Sauron](https://shohel.bro.bd/projects/sauron-whale-alerts) | Subscriptions site for a whale-alert Telegram bot | Core Devs (client work) | Frontend developer | 2024 |
 | [Face attendance HRMS](https://shohel.bro.bd/projects/face-attendance-hrms) | Attendance API and employee app with face check | Core Devs (client work) | Backend and mobile developer | 2025 |
 | [Cross Distance](https://shohel.bro.bd/projects/cross-distance-tutoring) | Tutoring marketplace dashboards | Core Devs (client work) | Frontend developer (UI fixes) | 2024 |
-| [Kvants mobile app](https://shohel.bro.bd/projects/mobile-apps) | Mobile app for an AI quant-trading platform | Core Devs (client work) | React Native developer | 2025–2026 |
+| [Kvants mobile app](https://shohel.bro.bd/projects/kvants-mobile-app) | Mobile app for an AI quant-trading platform | Core Devs (client work) | React Native developer | 2025–2026 |
 | [Athlify](https://shohel.bro.bd/projects/mobile-apps) | Sports app sign-up, onboarding and notifications | Core Devs (client work) | React Native lead | 2026 |
 | [ALGO SAND strategy bot dashboard](https://shohel.bro.bd/projects/trading-bot-dashboards) | Strategy builder and backtests for a trading bot | Core Devs (client work) | Frontend lead | 2026 |
 | [EVM arbitrage bot admin](https://shohel.bro.bd/projects/trading-bot-dashboards) | Operator panel for a flash-loan arbitrage bot | Core Devs (client work) | Frontend lead | 2025–2026 |
