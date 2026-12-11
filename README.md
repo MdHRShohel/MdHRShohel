@@ -61,7 +61,7 @@ npm install bd-bank-routing
 | [Pay360](https://shohel.bro.bd/projects/pay360) | Compact HR and payroll system | Open source | Sole developer | 2026 |
 | [Insurance agency CRM](https://shohel.bro.bd/projects/insurance-agency-task-crm-system) | Accounts, policy documents and alerts for an insurance agency | Core Devs (client work) | Full-stack developer | 2024–2025 |
 | [Crypto gift card shop](https://shohel.bro.bd/projects/gift-card-shop) | Gift cards paid in USDT on BSC and TRON | Core Devs (client work) | Full-stack developer | 2025 |
-| [Meana Raptor](https://shohel.bro.bd/projects/meana-raptor-web3-ecosystem) | Token site, NFT-linked store, staking and Telegram bot | Core Devs (client work) | Full-stack developer | 2023–2025 |
+| [Meana Raptor](https://shohel.bro.bd/projects/meana-raptor-web3-ecosystem) | Token site, merch store and admin with a Telegram bot | Core Devs (client work) | Full-stack developer | 2023–2025 |
 | [Support AI Bot](https://shohel.bro.bd/projects/support-ai-bot) | Telegram support bot answering from company documents | Core Devs (client work) | Full-stack developer | 2025 |
 | [TrueTerra AI chatbot](https://shohel.bro.bd/projects/trueterra-oils-ai-chatbot) | Product assistant on 2,446 articles and a catalogue | Core Devs (client work) | Backend developer | 2026 |
 | [ETHOS](https://shohel.bro.bd/projects/ethos-defi-protocol) | DeFi app on Base with Uniswap V4 pricing | Core Devs (client work) | Frontend developer | 2025–2026 |
