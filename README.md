@@ -37,6 +37,8 @@ pip install bd-bank-routing
 npm install bd-bank-routing
 ```
 
+**[bd-bank-routing-mcp](https://github.com/MdHRShohel/bd-bank-routing-mcp)**: an MCP server that lets an AI assistant check, explain and find routing numbers, with an eval suite of 32 English and Banglish questions. On Claude Opus 5.5 the model called the right tool every time and never stated a routing number no tool returned.
+
 <details>
 <summary><b>All 40 delivered projects</b> (role on each)</summary>
 
