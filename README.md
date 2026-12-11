@@ -37,7 +37,13 @@ pip install bd-bank-routing
 npm install bd-bank-routing
 ```
 
-**[bd-bank-routing-mcp](https://github.com/MdHRShohel/bd-bank-routing-mcp)**: an MCP server that lets an AI assistant check, explain and find routing numbers, with an eval suite of 32 English and Banglish questions. On Claude Opus 5.5 the model called the right tool every time and never stated a routing number no tool returned.
+**[bd-bank-routing-mcp](https://github.com/MdHRShohel/bd-bank-routing-mcp)**: an MCP server that lets an AI assistant check, explain and find routing numbers, with an eval suite of 32 English and Banglish questions. Across Claude Opus, Sonnet and Haiku the model called the right tool every time and never stated a routing number no tool returned. On npm and in the official MCP Registry.
+
+**[react-bd-routing](https://github.com/MdHRShohel/react-bd-routing)**: a React input for routing numbers. It names the bank, branch and district as you type, and catches a stored bank name that doesn't match the number. The dataset loads only on first use, so it adds 2.1 KB to your app. Accessible, tested on React 18 and 19.
+
+```bash
+npm install react-bd-routing
+```
 
 <details>
 <summary><b>All 41 delivered projects</b> (role on each)</summary>
