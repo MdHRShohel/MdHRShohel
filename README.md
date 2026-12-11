@@ -40,7 +40,7 @@ npm install bd-bank-routing
 **[bd-bank-routing-mcp](https://github.com/MdHRShohel/bd-bank-routing-mcp)**: an MCP server that lets an AI assistant check, explain and find routing numbers, with an eval suite of 32 English and Banglish questions. On Claude Opus 5.5 the model called the right tool every time and never stated a routing number no tool returned.
 
 <details>
-<summary><b>All 40 delivered projects</b> (role on each)</summary>
+<summary><b>All 41 delivered projects</b> (role on each)</summary>
 
 | Project | What it is | For | My role | Year |
 |---|---|---|---|---|
@@ -58,6 +58,7 @@ npm install bd-bank-routing
 | UntieAI website | Company website | Freelance clients | Frontend developer | 2024 |
 | [DailyTaka](https://shohel.bro.bd/projects/dailytaka) | Shared household money app (PWA) | My own products | Designer and engineer | 2026 |
 | [shohel.bro.bd](https://shohel.bro.bd) | This portfolio | My own products | Designer and developer | 2025–2026 |
+| [BD Bank Routing MCP](https://shohel.bro.bd/projects/bd-bank-routing-mcp) | MCP server for routing numbers, with an eval for invented numbers | Open source | Creator | 2026 |
 | [BD Bank Routing](https://shohel.bro.bd/projects/bd-bank-routing) | Open dataset and validator for Bangladeshi routing numbers | Open source | Creator | 2026 |
 | [ZEEOX ERP](https://shohel.bro.bd/projects/zeeox-erp) | Inventory ERP from purchase orders to invoices | Open source | Sole developer | 2026 |
 | [Pay360](https://shohel.bro.bd/projects/pay360) | Compact HR and payroll system | Open source | Sole developer | 2026 |
